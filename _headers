@@ -1,0 +1,2 @@
+/*
+  Content-Security-Policy: script-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'

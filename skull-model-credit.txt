@@ -1,0 +1,32 @@
+Nervi XII — skull atlas meshes
+Files: cranial-atlas-r2.bin and cranial-atlas-r2-lite.bin.
+The high-detail bones use BodyParts3D 4.0 official meshes
+(https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html)
+registered to the original atlas; the lightweight meshes and the tooth
+surfaces are derived from the Écorché extraction described below.
+Derived from Écorché (Charleeh, https://github.com/Charleeh/ecorche),
+source mesh SHA-256 9744d3dffced835961104447d23a781ad469588289ce322d84d000e0d498326c.
+Écorché is based on BodyParts3D, © The Database Center for Life Science,
+CC BY 4.0 (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/),
+and Z-Anatomy by Gauthier Kervyn, CC BY-SA 4.0 (https://www.z-anatomy.com/).
+The selected bones and teeth in this extraction are from BodyParts3D.
+Changes by Nervi XII: selected the 22 skull bones and 28 permanent teeth
+excluding the third molars, reoriented and recentered the mesh,
+separated groups for the two jaws, reprocessed the normals and ambient
+occlusion, and exported two triangle resolutions. The high-detail base
+preserves the source detail at the intracranial foramina and in the
+ethmoid, temporal, sphenoid and occipital bones.
+These derivative meshes are released under CC BY-SA 4.0:
+https://creativecommons.org/licenses/by-sa/4.0/
+Upstream notices: https://github.com/Charleeh/ecorche/blob/main/ATTRIBUTION.md
+
+The base view uses the same mesh with its vault digitally sectioned.
+The anatomical placement of the schematic landmarks was registered and
+cross-checked against Thomas Kirchner, A micro-CT of a human skull (2022),
+CC BY 4.0: https://doi.org/10.5281/zenodo.6108435 and Romano et al. (2019),
+https://doi.org/10.1186/s13244-019-0719-5. The CT mesh is not displayed.
+The additional eyeball is a parametric educational model, scaled after
+Bekerman et al. (2014), https://pubmed.ncbi.nlm.nih.gov/25431659/
+and Sanchis-Gimeno et al. (2012), https://pubmed.ncbi.nlm.nih.gov/22021086/.
+The iris pigmentation and fine episcleral vessels are illustrative.
+These 3D surfaces are educational, not intended for clinical use.
